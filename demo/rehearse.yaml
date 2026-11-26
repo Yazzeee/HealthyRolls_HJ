@@ -1,0 +1,7 @@
+# Local rehearsal only (the platform ignores ports):
+#   docker compose -f demo/compose.yaml -f demo/rehearse.yaml up
+# then open http://localhost:8080
+services:
+  client:
+    ports:
+      - "8080:80"
